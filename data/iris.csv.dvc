@@ -1,0 +1,5 @@
+outs:
+- md5: bf47e6b5c4cfc3526151da3a3f5a242e
+  size: 3889
+  hash: md5
+  path: iris.csv
